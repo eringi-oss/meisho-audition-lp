@@ -129,7 +129,7 @@ p,li,dd,dt{line-height:1.75;text-wrap:wrap;word-break:normal;overflow-wrap:break
 .history li.history-now::before{background:var(--accent);box-shadow:0 0 0 3px rgba(135,240,53,.3)}
 .history li.history-now .h-date{color:var(--green-deep)}
 .history li.history-now .h-body{margin-top:2px;font-family:var(--heading);font-size:18px;font-weight:700;line-height:1.5}
-.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;width:min(1080px,100%);max-width:100%;margin-inline:auto;padding-inline:20px;align-items:start}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;width:min(1080px,100%);max-width:100%;margin-inline:auto;padding-inline:20px;padding-bottom:36px;align-items:start}
 .photos>*{min-width:0}
 .photos picture{display:block;overflow:clip;position:relative;width:100%;height:auto;aspect-ratio:10/7}
 .photos img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 20%}
@@ -157,7 +157,8 @@ p,li,dd,dt{line-height:1.75;text-wrap:wrap;word-break:normal;overflow-wrap:break
 .band-accent,.apply{background:var(--card-tint);color:var(--ink);border-top:3px solid var(--accent)}
 .apply h2,.apply h3,.band-accent h2,.band-accent h3{color:var(--ink);border-color:var(--accent)}
 .apply h3{margin:22px 0 8px;font-size:18px;border:0}
-.band-accent{padding:32px 0;background:transparent;border-top:0}
+.band-accent{padding:32px 0 0;background:transparent;border-top:0}
+#about{padding-bottom:36px}
 .join{list-style:none;margin:0;padding:0}
 .join li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;position:relative;padding-bottom:8px}
 .join li::before{content:"";position:absolute;left:21px;top:42px;bottom:0;width:2px;background:rgba(135,240,53,.75)}
@@ -256,6 +257,8 @@ html.has-sticky-entry{padding-bottom:var(--sticky-h,64px)}
   .support-grid li{padding:18px 0}
   .support-grid li:nth-child(2){border-top:1px solid var(--line)}
   .sec{padding:72px 0}
+  #about{padding-bottom:52px}
+  .photos{padding-bottom:52px}
   #faq.sec{padding:56px 0}
 }
 @media (max-width:799px){.qr{display:none}}
